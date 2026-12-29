@@ -1,0 +1,13 @@
+OrderID,OrderDate,Product,Category,City,Quantity,Price,Revenue,Month
+1001,2026-01-05,Laptop,Electronics,Chennai,2,45000,90000,2026-01
+1002,2026-01-08,Mouse,Accessories,Coimbatore,5,500,2500,2026-01
+1003,2026-01-15,Keyboard,Accessories,Madurai,3,1200,3600,2026-01
+1004,2026-02-03,Monitor,Electronics,Chennai,2,12000,24000,2026-02
+1005,2026-02-11,Laptop,Electronics,Salem,1,45000,45000,2026-02
+1006,2026-02-20,Mouse,Accessories,Chennai,8,500,4000,2026-02
+1007,2026-03-02,Keyboard,Accessories,Coimbatore,4,1200,4800,2026-03
+1008,2026-03-14,Monitor,Electronics,Madurai,3,12000,36000,2026-03
+1009,2026-03-21,Laptop,Electronics,Chennai,1,45000,45000,2026-03
+1010,2026-03-28,Mouse,Accessories,Salem,6,500,3000,2026-03
+1011,2026-04-04,Monitor,Electronics,Coimbatore,2,12000,24000,2026-04
+1012,2026-04-18,Keyboard,Accessories,Chennai,5,1200,6000,2026-04
